@@ -1,0 +1,38 @@
+{
+  "name": "cli-with-react",
+  "version": "1.0.0",
+  "description": "Interactive CLI built with Ink, Bun and React 19",
+  "main": "./dist/index.js",
+  "bin": {
+    "cli": "./dist/index.js"
+  },
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run src/index.tsx",
+    "typecheck": "tsc --noEmit",
+    "build": "pnpm typecheck && bun run build.ts",
+    "compile": "pnpm typecheck && bun run build-compile.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "25.5.0",
+    "@types/react": "19.2.14",
+    "react-devtools-core": "^7.0.1"
+  },
+  "peerDependencies": {
+    "typescript": "6.0.2"
+  },
+  "dependencies": {
+    "ink": "6.8.0",
+    "ink-text-input": "6.0.0",
+    "ink-checkbox": "1.0.12",
+    "ink-select-input": "6.2.0",
+    "ink-ascii": "0.0.4",
+    "ink-confirm-input": "2.0.0",
+    "ink-gradient": "4.0.0",
+    "ink-spinner": "5.0.0",
+    "meow": "14.1.0",
+    "react": "19.2.4"
+  }
+}
